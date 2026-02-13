@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+chromadb
+ollama
+langchain-text-splitters
+prometheus-client
